@@ -1,0 +1,12 @@
+tuple=(True,False,(1,2,3),[2.3,4.456,"hello"])
+print(tuple)
+tuple1=(2,3,2,22,1,3,56,7,3,2,21,3,4,5,1)
+print(tuple1)
+tuple2=(9)
+tuple3=(tuple1,tuple2)
+print(tuple3)
+tuple4=(4,4,3,4,5,56,6)
+print(tuple4.count(87))
+tuple5=tuple4[2:6]
+print(tuple5)
+print(tuple4[:4])
